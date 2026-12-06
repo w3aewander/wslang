@@ -1,0 +1,1 @@
+gcc -Wall -Wextra lexer.c -o wsc
